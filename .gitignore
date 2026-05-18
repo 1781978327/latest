@@ -1,0 +1,107 @@
+# Dependency / package manager outputs
+**/node_modules/
+**/.gradle/
+**/target/
+**/build/
+**/dist/
+**/out/
+*.class
+*.jar
+*.war
+*.tsbuildinfo
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Frontend generated typing files
+web-vue/auto-imports.d.ts
+web-vue/components.d.ts
+
+# Repo-specific C/C++ build directories
+Hardware/build/
+Sound_Monitoring/build/
+Sound_Monitoring/src/build/
+Sound_Monitoring/src/build_refactor/
+yolov8-rk3588-cpp-3-15/build/
+yolov8-rk3588-cpp-3-15/build_release/
+yolov8-rk3588-cpp-3-15/build_new/
+yolov8-rk3588-cpp-3-15/build_test/
+yolov8-rk3588-cpp-3-15/build_local/
+yolov8-rk3588-cpp-3-15/build_refactor/
+**/cmake-build-*/
+
+# Local runtime / upload / recording outputs
+.runtime/
+**/uploads/
+**/upload/
+**/recordings/
+Sound_Monitoring/alarm_audio/
+Sound_Monitoring/debug_audio/
+Sound_Monitoring/音频/
+
+# Local Gradle installation unpacked in this repo
+web-springboot/gradle-*/
+
+# Model weights and local AI runtime assets
+*.rknn
+*.onnx
+*.pt
+*.pth
+*.engine
+*.bin
+
+# Audio / video / profiling samples
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.aac
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.webm
+*.prof
+*.pcm
+
+# Common generated executables and third-party runtime binaries
+Hardware/sensor_reader
+Hardware/sensor_reader_http
+Hardware/sensor_reader_fixed
+Hardware/dht11/dht11
+Hardware/ads1115/ads1115_read
+Hardware/ads1115/mq-2/mq2_read
+yolov8-rk3588-cpp-3-15/mediamtx
+yolov8-rk3588-cpp-3-15/src/mediamtx
+
+# Local databases / temp data
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+*.log
+npm-debug.log*
+*.tmp
+*.bak
+*.orig
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local env files
+.env
+.env.local
+.env.*.local

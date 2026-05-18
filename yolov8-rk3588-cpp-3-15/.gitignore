@@ -1,0 +1,24 @@
+# Build/install outputs
+/build
+/build_release
+/build_new
+/build_test
+/install
+
+# Dependency/build byproducts
+*.d
+*.o
+*.obj
+*.lo
+*.slo
+*.gch
+*.pch
+
+# Local tooling and generated artifacts
+/.codex
+/frame.jpg
+/-d
+/-H
+/test_ffmpeg
+/test_ffmpeg_bin
+/test_video_read
