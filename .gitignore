@@ -48,14 +48,25 @@ web-springboot/gradle-*/
 *.engine
 *.bin
 
-# Heavy prebuilt SDKs and local binary dependencies kept outside Git
-Sound_Monitoring/3rdparty/opencv/
-Sound_Monitoring/3rdparty/fftw/
-Sound_Monitoring/3rdparty/rknpu2/
-Sound_Monitoring/3rdparty/libsndfile/
-Sound_Monitoring/3rdparty/kaldi_native_fbank/
-Sound_Monitoring/3rdparty/librga/
-Sound_Monitoring/3rdparty/jpeg_turbo/
+# Heavy prebuilt SDK binaries kept outside Git
+Sound_Monitoring/3rdparty/opencv/opencv-android-sdk-build/
+Sound_Monitoring/3rdparty/opencv/opencv-linux-armhf/
+Sound_Monitoring/3rdparty/opencv/opencv-linux-aarch64/bin/
+Sound_Monitoring/3rdparty/opencv/opencv-linux-aarch64/lib/
+Sound_Monitoring/3rdparty/opencv/opencv-linux-aarch64/share/OpenCV/3rdparty/
+Sound_Monitoring/3rdparty/opencv/opencv-linux-aarch64/share/OpenCV/haarcascades/
+Sound_Monitoring/3rdparty/fftw/Android/
+Sound_Monitoring/3rdparty/fftw/Linux/
+Sound_Monitoring/3rdparty/rknpu2/Android/
+Sound_Monitoring/3rdparty/rknpu2/Linux/
+Sound_Monitoring/3rdparty/libsndfile/Android/
+Sound_Monitoring/3rdparty/libsndfile/Linux/
+Sound_Monitoring/3rdparty/kaldi_native_fbank/Android/
+Sound_Monitoring/3rdparty/kaldi_native_fbank/Linux/
+Sound_Monitoring/3rdparty/librga/Android/
+Sound_Monitoring/3rdparty/librga/Linux/
+Sound_Monitoring/3rdparty/jpeg_turbo/Android/
+Sound_Monitoring/3rdparty/jpeg_turbo/Linux/
 yolov8-rk3588-cpp-3-15/include/3rdparty/opencv/
 yolov8-rk3588-cpp-3-15/include/3rdparty/opencv.tar.gz
 yolov8-rk3588-cpp-3-15/include/librknn_api.so
